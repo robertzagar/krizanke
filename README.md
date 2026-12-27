@@ -26,3 +26,5 @@ The bundled offline word list (`sloleks_words.txt`) is derived from the **Slolek
 
 * **Source:** Čibej, J., Gantar, P., Dobrovoljc, K., Krek, S., Holozan, P., Erjavec, T., Romih, M., Arhar Holdt, Š., Kosem, I., & Robnik-Šikonja, M. (2022). *Morphological lexicon Sloleks 3.1*. Slovenian language resource repository CLARIN.SI.
 * **License:** [CC BY-SA 4.0](https://creativecommons.org)
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/robertzagar)
